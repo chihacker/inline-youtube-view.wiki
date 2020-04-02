@@ -1,22 +1,3 @@
-Skip to content
- Enterprise
-Search or jump to…
-
-Pull requests
-Issues
-Explore
- 
-@daesoon-choi 
-1
-00daesoon-choi/Interview 
- Private
- Code Issues 0 Pull requests 0
- ZenHub Projects 0 Wiki Insights Settings
-Interview/app/src/main/java/com/cmcmcmcm/interview/MainActivity.kt
-@daesoon-choi daesoon-choi first commit
-6b17ea6 2 hours ago
-52 lines (34 sloc)  889 Bytes
-  
 package com.cmcmcmcm.interview
 
 import androidx.appcompat.app.AppCompatActivity
@@ -67,12 +48,3 @@ object DoSomething {
         Thread.sleep(1000)
     }
 }
-
-© 2020 GitHub, Inc.
-Help
-Support
-API
-Training
-Blog
-About
-GitHub Enterprise Server 2.19.6
